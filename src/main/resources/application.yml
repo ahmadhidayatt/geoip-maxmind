@@ -9,10 +9,10 @@ server:
 
 
 maxmind:
-  license: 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
+  license: your-secret
   edition-id: GeoLite2-City
   update:
-    url: "https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-City&license_key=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&suffix=tar.gz"
+    url: "https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-City&license_key=your-secret&suffix=tar.gz"
     enabled: true
     cron: "0 6 * * * ?"
 
