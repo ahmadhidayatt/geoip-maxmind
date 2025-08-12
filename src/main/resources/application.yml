@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: Komi Geoip Service
+  cloud:
+    vault:
+      token: test
+server:
+  port: 8082
+
+
+maxmind:
+  license: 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
+  edition-id: GeoLite2-City
+  update:
+    url: "https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-City&license_key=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&suffix=tar.gz"
+    enabled: true
+    cron: "0 6 * * * ?"
+
+
+logging:
+  level:
+    root: INFO
+komi:
+  mii:
+    geoip:
+      mmdb:
+        schedule:
+          cron: "0 0 3 * * MON"
+        path: D:/Kerja/softwareAG/GEOIP/GeoLite2-City/GeoLite2-City.mmdb
+        backup-dir : D:/Kerja/softwareAG/GEOIP/GeoLite2-City/backup
+      external:
+          location-ip-info: http://ip-api.com/json/
+
